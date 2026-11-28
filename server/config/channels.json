@@ -1429,7 +1429,11 @@
     "youtube-RBCAkM0H5fY",
     "youtube-6kvXzG8ICV0",
     "youtube-bx025ZlANzs",
-    "youtube-PkBpe6tAkS8"
+    "youtube-PkBpe6tAkS8",
+    "due-south-1994-98",
+    "due-south-1994-99",
+    "due-south-s1",
+    "due-south-s2"
   ],
   "channels": [
     {
@@ -22193,38 +22197,6 @@
         },
         {
           "identifiers": [
-            "due-south-1994-98"
-          ],
-          "ignoreYear": true,
-          "maxEntriesPerItem": 3,
-          "claim": true
-        },
-        {
-          "identifiers": [
-            "due-south-1994-99"
-          ],
-          "ignoreYear": true,
-          "maxEntriesPerItem": 3,
-          "claim": true
-        },
-        {
-          "identifiers": [
-            "due-south-s1"
-          ],
-          "ignoreYear": true,
-          "maxEntriesPerItem": 3,
-          "claim": true
-        },
-        {
-          "identifiers": [
-            "due-south-s2"
-          ],
-          "ignoreYear": true,
-          "maxEntriesPerItem": 2,
-          "claim": true
-        },
-        {
-          "identifiers": [
             "reboot-complete-series"
           ],
           "ignoreYear": true,
@@ -22248,7 +22220,7 @@
           "tag": "diversity"
         },
         {
-          "query": "(subject:(cbc OR ctv OR \"city tv\" OR ytv OR teletoon OR muchmusic OR cfl OR \"global television\") OR title:(\"red green\" OR \"corner gas\" OR \"kids in the hall\" OR sctv OR degrassi OR \"mr. meaty\" OR \"due south\" OR reboot) AND -collection:tvnews AND -title:(\"planet earth\" OR cybersix OR \"bob the builder\" OR romeo OR \"dragon ball\" OR hamtaro OR \"recorded vhs\" OR \"cbc morning\")) AND -subject:(xxx OR nsfw OR erotica OR erotic OR fetish OR sexploitation OR porn OR pornography OR softcore OR hentai OR ecchi) AND -title:(nsfw OR xxx OR porn OR hentai OR erotic) AND -language:(spa OR spanish OR jpn OR japanese OR chi OR chinese OR zho OR pol OR polish OR fre OR french OR fra OR ger OR german OR deu OR ita OR italian OR por OR portuguese OR rus OR russian OR kor OR korean OR hin OR hindi OR ara OR arabic OR tur OR vie OR ind OR tha OR hmn) AND -collection:(audio_sermons OR audio_religion) AND -subject:(christian OR christianity OR gospel OR church OR sermon OR sermons OR \"praise the lord\" OR tbn OR worship OR bible OR biblical OR ministry OR religious OR evangelist) AND -title:(iklan OR atashin OR \"totally rad\" OR fanvid) AND -identifier:(\"degrassi-the-next-generation-serie-4-5-6\") AND -title:(\"freddys nightmares\" OR \"tales from the crypt\") AND -identifier:(\"wizbitboottest\")"
+          "query": "(subject:(cbc OR ctv OR \"city tv\" OR ytv OR teletoon OR muchmusic OR cfl OR \"global television\") OR title:(\"red green\" OR \"corner gas\" OR \"kids in the hall\" OR sctv OR degrassi OR \"mr. meaty\" OR reboot) AND -collection:tvnews AND -title:(\"due south\" OR \"planet earth\" OR cybersix OR \"bob the builder\" OR romeo OR \"dragon ball\" OR hamtaro OR \"recorded vhs\" OR \"cbc morning\")) AND -subject:(xxx OR nsfw OR erotica OR erotic OR fetish OR sexploitation OR porn OR pornography OR softcore OR hentai OR ecchi) AND -title:(nsfw OR xxx OR porn OR hentai OR erotic) AND -language:(spa OR spanish OR jpn OR japanese OR chi OR chinese OR zho OR pol OR polish OR fre OR french OR fra OR ger OR german OR deu OR ita OR italian OR por OR portuguese OR rus OR russian OR kor OR korean OR hin OR hindi OR ara OR arabic OR tur OR vie OR ind OR tha OR hmn) AND -collection:(audio_sermons OR audio_religion) AND -subject:(christian OR christianity OR gospel OR church OR sermon OR sermons OR \"praise the lord\" OR tbn OR worship OR bible OR biblical OR ministry OR religious OR evangelist) AND -title:(iklan OR atashin OR \"totally rad\" OR fanvid) AND -identifier:(\"degrassi-the-next-generation-serie-4-5-6\") AND -title:(\"freddys nightmares\" OR \"tales from the crypt\") AND -identifier:(\"wizbitboottest\")"
         },
         {
           "identifiers": [
@@ -22382,7 +22354,7 @@
           "start": "15:00",
           "end": "16:30",
           "sources": [
-            9
+            5
           ],
           "minMinutes": 90
         },
@@ -22395,7 +22367,7 @@
           "start": "14:00",
           "end": "15:30",
           "sources": [
-            10
+            6
           ],
           "minMinutes": 90
         }
