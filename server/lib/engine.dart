@@ -138,7 +138,11 @@ class Engine implements Schedule {
     final pool = _pool[c.number] ?? const <Entry>[];
     final eps = _serials[c.number];
     final ids = {if (eps != null) for (final slot in eps) for (final show in slot) for (final e in show) e.id};
-    return [for (final e in pool) if (!ids.contains(e.id) && !isRare(c, e) && !isBlockOnly(c, e)) e];
+    final plain = [for (final e in pool) if (!isRare(c, e) && !isBlockOnly(c, e)) e];
+    final rest = [for (final e in plain) if (!ids.contains(e.id)) e];
+    // ponytail: a pool that is nearly all serial episodes (Starbase) would be OFF AIR outside its blocks; under 5% other
+    // programmes, the episodes fill the rest of the day too (repeats possible). Same rule as the app.
+    return rest.length * 20 < plain.length ? plain : rest;
   }
 
   List<SerialBlock> Function(DateTime)? _blocksFor(Channel c) =>
