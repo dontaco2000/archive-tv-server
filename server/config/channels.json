@@ -7672,7 +7672,7 @@
       "primeTime": {
         "start": "19:00",
         "slots": 5,
-        "slotMinutes": 60
+        "slotMinutes": 45
       },
       "serials": [
         {
@@ -7686,18 +7686,11 @@
                 "star-trek-1x-01-the-cage_20231231"
               ],
               "episode": "^Star Trek - (\\d)x(\\d\\d) "
-            },
-            {
-              "title": "Star Trek: The Animated Series",
-              "identifiers": [
-                "star-trek-tas-s-01-e-05"
-              ],
-              "episode": "^Star Trek TAS S(\\d\\d)E(\\d\\d)"
             }
           ]
         },
         {
-          "start": "20:00",
+          "start": "19:45",
           "epoch": "2026-11-20",
           "perDay": 1,
           "shows": [
@@ -7712,7 +7705,7 @@
           ]
         },
         {
-          "start": "21:00",
+          "start": "20:30",
           "epoch": "2026-11-20",
           "perDay": 1,
           "shows": [
@@ -7727,7 +7720,7 @@
           ]
         },
         {
-          "start": "22:00",
+          "start": "21:15",
           "epoch": "2026-11-20",
           "perDay": 1,
           "shows": [
@@ -7742,7 +7735,7 @@
           ]
         },
         {
-          "start": "23:00",
+          "start": "22:00",
           "epoch": "2026-11-20",
           "perDay": 1,
           "shows": [
