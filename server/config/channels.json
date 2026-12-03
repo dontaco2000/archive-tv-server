@@ -28356,6 +28356,382 @@
         }
       ],
       "blackAndWhite": true
+    },
+    {
+      "number": 92,
+      "name": "Tank TV",
+      "logo": "Logos/4x3/tanktv.png",
+      "genre": "Comedy & Variety",
+      "sources": [
+        {
+          "identifiers": [
+            "kenan-and-kel-season-4-episode-10-oh-brother_480",
+            "kenan-and-kel-two-heads-are-better-than-none",
+            "kenan-kel-two-heads-are-better-than-none-2000-nickelodeon-broadcast-with-commercials"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 10,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "small-wonder-1985",
+            "small.wonder.series"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "ALF-The-Complete-Series",
+            "alf-complete"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "boy-meets-world-complete"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "the-cosby-show-complete-series_202512"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "a-different-world-6.17-18",
+            "ADifferentWorldAllSFairSeason2Episode9",
+            "a-different-world-season-6-episode-25-college-kid"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 10,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "lois.-and.-clark.-the.-new.-adventures.-of.-superman.-s",
+            "lois-and-clark-the-new-adventures-of-superman"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "the-jeffersons-Lando18"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "night-court-1984-tvland-biography-lifetime-network-logos-s2-s9"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "ge-a-b-s-6-e-0-m-g-t-c",
+            "gimme-a-break-s-1-e-09-julies-first-love"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "alice-_tv_Lando18",
+            "flo-1980-81-sitcom"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "the.-greatest.-american.-hero.-s-01-e-01-e-02-pilot-ufo-encounter.-the-greatest-",
+            "the-greatest-american-hero-s-01-e-01-pilot-in-stereo"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "coach-tv-series_202511"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "perfect-strangers-Lando18"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "QLSeason1",
+            "QLSeason2",
+            "qlseason-3",
+            "QLSeason4",
+            "QLSeason5"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "in-the-heat-of-the-night-1988-1985-complete-series"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "the-golden-girls-complete-480p-x264"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "mamas-family-Lando18"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "thewonderyear"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "are-you-being-served_202502",
+            "are-you-being-served_202605"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 25,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "saleofthecentury1985syn-bmp",
+            "saleofthecenturysynnovember1985finalweekofshopping",
+            "sotclaurachambers",
+            "buzzr-sotc-030189-1571-01",
+            "buzzr-sotc-030289-1572-01",
+            "SOTC-030389-1573-01",
+            "buzzr-sotc-032089-1574-01",
+            "buzzr-sotc-032189-1575-01",
+            "buzzr-sotc-032289-1576-01",
+            "SOTC-032389-1577-01",
+            "SOTC-032489-1578-01"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 30,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "newlmad-bmp",
+            "letsmakeadeal1971-bmp",
+            "letsmakeadealtapeddecember211976lasvegasfinaleconvertvideoonline.com",
+            "letsmakeadealspring1975bigdeal12589convertvideoonline.com",
+            "LetsMakeADealMontyHall1973EpisodeNewStudio"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 30,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "hollywood-squares_202304"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 40,
+          "tag": "tanktv"
+        },
+        {
+          "query": "(title:(\"hee haw\")) AND -subject:(xxx OR nsfw OR erotica OR erotic OR fetish OR sexploitation OR porn OR pornography OR softcore OR hentai OR ecchi OR nudity OR naturism) AND -title:(nsfw OR xxx OR porn OR hentai OR erotic OR nude OR naked OR topless OR sexy OR nudist OR naturisme OR tabou OR taboo OR \"real sex\" OR stripper) AND -language:(spa OR por OR pol OR fre OR ger OR ita OR rus OR chi OR hin OR kor OR tur OR ara OR dut OR jpn) AND -collection:(tvnews OR tvarchive OR mirrortube OR bliptv OR fringe OR podcasts OR social-media-video OR deemphasize OR gorelicktv OR industry-archives OR movie_trailers_unsorted OR funnyordie) AND -identifier:(youtube-* OR BitChute-* OR yt-*) AND -title:(promo OR promos OR trailer OR \"vhs tape\" OR uncensored OR playboy)",
+          "ignoreYear": true,
+          "maxEntries": 60,
+          "maxEntriesPerItem": 2,
+          "tag": "tanktv"
+        },
+        {
+          "query": "(title:(\"tic tac dough\" OR \"tic-tac-dough\")) AND -identifier:(tic-tac-dough-gsn-*) AND -subject:(xxx OR nsfw OR erotica OR erotic OR fetish OR sexploitation OR porn OR pornography OR softcore OR hentai OR ecchi OR nudity OR naturism) AND -title:(nsfw OR xxx OR porn OR hentai OR erotic OR nude OR naked OR topless OR sexy OR nudist OR naturisme OR tabou OR taboo OR \"real sex\" OR stripper) AND -language:(spa OR por OR pol OR fre OR ger OR ita OR rus OR chi OR hin OR kor OR tur OR ara OR dut OR jpn) AND -collection:(tvnews OR tvarchive OR mirrortube OR bliptv OR fringe OR podcasts OR social-media-video OR deemphasize OR gorelicktv OR industry-archives OR movie_trailers_unsorted OR funnyordie) AND -identifier:(youtube-* OR BitChute-* OR yt-*) AND -title:(promo OR promos OR trailer OR \"vhs tape\" OR uncensored OR playboy)",
+          "ignoreYear": true,
+          "maxEntries": 50,
+          "maxEntriesPerItem": 2,
+          "tag": "tanktv"
+        },
+        {
+          "query": "(title:(\"jokers wild\" OR \"joker's wild\")) AND -identifier:(jokers-wild-s-*) AND -subject:(xxx OR nsfw OR erotica OR erotic OR fetish OR sexploitation OR porn OR pornography OR softcore OR hentai OR ecchi OR nudity OR naturism) AND -title:(nsfw OR xxx OR porn OR hentai OR erotic OR nude OR naked OR topless OR sexy OR nudist OR naturisme OR tabou OR taboo OR \"real sex\" OR stripper) AND -language:(spa OR por OR pol OR fre OR ger OR ita OR rus OR chi OR hin OR kor OR tur OR ara OR dut OR jpn) AND -collection:(tvnews OR tvarchive OR mirrortube OR bliptv OR fringe OR podcasts OR social-media-video OR deemphasize OR gorelicktv OR industry-archives OR movie_trailers_unsorted OR funnyordie) AND -identifier:(youtube-* OR BitChute-* OR yt-*) AND -title:(promo OR promos OR trailer OR \"vhs tape\" OR uncensored OR playboy)",
+          "ignoreYear": true,
+          "maxEntries": 50,
+          "maxEntriesPerItem": 2,
+          "tag": "tanktv"
+        },
+        {
+          "query": "(title:(\"austin city limits\")) AND identifier:(*austin-city-limit* OR *austincitylimit*) AND -identifier:(acctvtx-* OR gmltx-*) AND -subject:(xxx OR nsfw OR erotica OR erotic OR fetish OR sexploitation OR porn OR pornography OR softcore OR hentai OR ecchi OR nudity OR naturism) AND -title:(nsfw OR xxx OR porn OR hentai OR erotic OR nude OR naked OR topless OR sexy OR nudist OR naturisme OR tabou OR taboo OR \"real sex\" OR stripper) AND -language:(spa OR por OR pol OR fre OR ger OR ita OR rus OR chi OR hin OR kor OR tur OR ara OR dut OR jpn) AND -collection:(tvnews OR tvarchive OR mirrortube OR bliptv OR fringe OR podcasts OR social-media-video OR deemphasize OR gorelicktv OR industry-archives OR movie_trailers_unsorted OR funnyordie) AND -identifier:(youtube-* OR BitChute-* OR yt-*) AND -title:(promo OR promos OR trailer OR \"vhs tape\" OR uncensored OR playboy)",
+          "ignoreYear": true,
+          "maxEntries": 60,
+          "maxEntriesPerItem": 2,
+          "tag": "tanktv"
+        },
+        {
+          "identifiers": [
+            "late-night-with-conan-o-brien-1998",
+            "late-night-with-conan-o-brien-1999",
+            "late-night-with-conan-o-brien-2000",
+            "late-night-with-conan-o-brien-2001",
+            "late-night-with-conan-o-brien-2002",
+            "late-night-with-conan-o-brien-2003",
+            "late-night-with-conan-o-brien-2004",
+            "late-night-with-conan-o-brien-2005",
+            "late-night-with-conan-o-brien-2006",
+            "late-night-with-conan-o-brien-2007",
+            "late-night-with-conan-o-brien-2008",
+            "LateNightWithConanOBrien19991112JayLenoRebeccaRomijnStamosSmashMouth"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 12,
+          "rated": "R",
+          "tag": "tanktv_late"
+        },
+        {
+          "query": "(title:(\"showtime at the apollo\")) AND -title:(\"inner city\") AND -subject:(xxx OR nsfw OR erotica OR erotic OR fetish OR sexploitation OR porn OR pornography OR softcore OR hentai OR ecchi OR nudity OR naturism) AND -title:(nsfw OR xxx OR porn OR hentai OR erotic OR nude OR naked OR topless OR sexy OR nudist OR naturisme OR tabou OR taboo OR \"real sex\" OR stripper) AND -language:(spa OR por OR pol OR fre OR ger OR ita OR rus OR chi OR hin OR kor OR tur OR ara OR dut OR jpn) AND -collection:(tvnews OR tvarchive OR mirrortube OR bliptv OR fringe OR podcasts OR social-media-video OR deemphasize OR gorelicktv OR industry-archives OR movie_trailers_unsorted OR funnyordie) AND -identifier:(youtube-* OR BitChute-* OR yt-*) AND -title:(promo OR promos OR trailer OR \"vhs tape\" OR uncensored OR playboy)",
+          "ignoreYear": true,
+          "maxEntries": 30,
+          "maxEntriesPerItem": 2,
+          "rated": "R",
+          "tag": "tanktv_late"
+        },
+        {
+          "identifiers": [
+            "mpfc-remastered_hd",
+            "monty-pythons-flying-circus-ntsc-dvd-set",
+            "mpfc-remastered_20210305_1553"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 46,
+          "rated": "R",
+          "tag": "tanktv_late"
+        },
+        {
+          "identifiers": [
+            "the.-blues.-brothers.-1980.-extended.-1080p.-blu-ray.-h-264.-aac-rarbg",
+            "the-jerk",
+            "the-crippled-masters-1979",
+            "reservoir-dogs.-1992.-blu-ray.-1080p.x-264.-yify_202307",
+            "top_15_movies",
+            "raising.-arizona.-1987.720p.-blu-ray.x-264-yts.-am",
+            "oscar.-1991.",
+            "my-lucky-stars-with-trailers",
+            "SnakeInTheEaglesShadow1978Sribats75",
+            "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english",
+            "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english",
+            "rumble-in-the-bronx-1995_202408",
+            "who-framed-roger-rabbit_uk_dvd_iso",
+            "cheech-chongs-the-corsican-brothers-480p-23",
+            "holy-grail-interlaced",
+            "monty.-pythons.-life.-of.-brian.-blu-ray.-720p",
+            "monty-python__the-meaning-of-life__1983",
+            "dvd_blazing_saddles",
+            "unbreakable-dvd_202302",
+            "robin-hood-prince-of-thieves-1991_202406",
+            "real-genius-1985-remastered-1080p",
+            "batman-1989-vhs_202509",
+            "man-b-4t-ret-0rn-4n-1080p-dual-3.5-gb",
+            "tom-hanks-in-big-rated-pg-extended-cut-movie-1988-familycomedy",
+            "a.-bronx.-tale.-1993.1080p.-blu-ray.x-265-rarbg_202409"
+          ],
+          "ignoreYear": true,
+          "maxEntriesPerItem": 1,
+          "rated": "R",
+          "tag": "tanktv_late"
+        }
+      ],
+      "excludeIdentifiers": [
+        "my-lucky-stars-with-trailers/0. My LUCKY STARS TRAILERs.ia.mp4",
+        "my-lucky-stars-with-trailers/0. My LUCKY STARS TRAILERs.mp4",
+        "my-lucky-stars-with-trailers/2. My Lucky Stars (1985 Subtitled).ia.mp4",
+        "my-lucky-stars-with-trailers/2. My Lucky Stars (1985 Subtitled).mp4",
+        "my-lucky-stars-with-trailers/3. My LUCKY STARS TRAILERs.ia.mp4",
+        "my-lucky-stars-with-trailers/3. My LUCKY STARS TRAILERs.mp4",
+        "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english/1. Drunken Master [1978 Uncut Cantonese subtitled in English].ia.mp4",
+        "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english/1. Drunken Master [1978 Uncut Cantonese subtitled in English].mp4",
+        "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english/3. Drunken Master [1978] [Thriller English subtitles].ia.mp4",
+        "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english/3. Drunken Master [1978] [Thriller English subtitles].mp4",
+        "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english/4. Drunken Master (VHSrip).ia.mp4",
+        "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english/4. Drunken Master (VHSrip).mp4",
+        "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english/5. DRUNKEN MASTER Trailers.ia.mp4",
+        "drunken-master-1978-uncut-cantonese-subtitled-and-dubbed-in-english/5. DRUNKEN MASTER Trailers.mp4",
+        "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english/2. Drunken.Master II [1994 Uncut Cantonese Subtitled in English].ia.mp4",
+        "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english/2. Drunken.Master II [1994 Uncut Cantonese Subtitled in English].mp4",
+        "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english/3. Drunken Master II [1994] [Thriller-style English subtitles].ia.mp4",
+        "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english/3. Drunken Master II [1994] [Thriller-style English subtitles].mp4",
+        "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english/4. The Legend of Drunken Master [Drunken Master 2 english dub].ia.mp4",
+        "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english/4. The Legend of Drunken Master [Drunken Master 2 english dub].mp4",
+        "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english/5. DRUNKEN MASTER II Trailers.ia.mp4",
+        "drunken-master-2-1994-uncut-dubbed-and-subtitled-in-english/5. DRUNKEN MASTER II Trailers.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit10.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit11.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit12.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit13.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit14.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit15.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit16.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit17.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit18.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit19.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit20.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit3.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit4.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit7.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit8.mp4",
+        "who-framed-roger-rabbit_uk_dvd_iso/Who Framed Roger Rabbit9.mp4",
+        "holy-grail-interlaced/Holy Grail Interlaced.mkv",
+        "holy-grail-interlaced/Holy Grail Interlaced.mp4",
+        "dvd_blazing_saddles/dvd_blazing_saddles2.mp4",
+        "dvd_blazing_saddles/dvd_blazing_saddles2.ogv",
+        "tom-hanks-in-big-rated-pg-extended-cut-movie-1988-familycomedy/1.Big (1988 Movie) Movie Title Big .mkv",
+        "tom-hanks-in-big-rated-pg-extended-cut-movie-1988-familycomedy/1.Big (1988 Movie) Movie Title Big .mp4",
+        "tom-hanks-in-big-rated-pg-extended-cut-movie-1988-familycomedy/2.Big (1988) Trailer.mkv",
+        "tom-hanks-in-big-rated-pg-extended-cut-movie-1988-familycomedy/2.Big (1988) Trailer.mp4",
+        "tom-hanks-in-big-rated-pg-extended-cut-movie-1988-familycomedy/4.Tom Hanks In Big (1988) Extended Cut Edition.mkv",
+        "tom-hanks-in-big-rated-pg-extended-cut-movie-1988-familycomedy/4.Tom Hanks In Big (1988) Extended Cut Edition.mp4",
+        "spoonacl",
+        "2010ssbinerludehysteriaacl",
+        "Inner_City_All_Stars_Showtime_at_the_Apollo_Performance",
+        "1987-let-the-heartache-ride",
+        "austin-city-limits-damien-rice-patti-griffth-fweb-stephani-on-snl-music-only-let"
+      ]
     }
   ]
 }
